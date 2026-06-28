@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+saved_model/
+
+dataset/
+
+.venv/
+venv/
+
+.idea/
+.vscode/
+
+*.log
+
+.DS_Store
